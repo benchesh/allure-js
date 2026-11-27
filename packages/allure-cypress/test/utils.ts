@@ -87,8 +87,8 @@ export const runCypressInlineTest = async (
   await step("Prepare files", async () => {
     const allureCommonsModulePath = require.resolve("allure-js-commons");
     const allureCommonsSyncModulePath = require.resolve("allure-js-commons/sync");
-    const allureCypressModulePath = require.resolve("allure-cypress");
-    const allureCypressReporterModulePath = require.resolve("allure-cypress/reporter");
+    const allureCypressModulePath = require.resolve("@benchesh/allure-cypress");
+    const allureCypressReporterModulePath = require.resolve("@benchesh/allure-cypress/reporter");
 
     for (const [testFile, getContent] of Object.entries(testFilesToWrite)) {
       const fileDir = dirname(join(testDir, testFile));

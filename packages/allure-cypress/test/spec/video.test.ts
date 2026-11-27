@@ -13,7 +13,7 @@ describe("write video for every test", () => {
       `,
       "cypress.config.js": ({ allureDirPath }) =>
         `
-      const { allureCypress } = require("allure-cypress/reporter");
+      const { allureCypress } = require("@benchesh/allure-cypress/reporter");
 
       module.exports = {
         e2e: {
@@ -72,7 +72,7 @@ describe("write video for failed tests only", () => {
       `,
       "cypress.config.js": ({ allureDirPath }) =>
         `
-          const { allureCypress } = require("allure-cypress/reporter");
+          const { allureCypress } = require("@benchesh/allure-cypress/reporter");
 
           module.exports = {
             e2e: {
@@ -115,7 +115,7 @@ describe("write video for failed tests only", () => {
       `,
       "cypress.config.js": ({ allureDirPath }) =>
         `
-          const { allureCypress } = require("allure-cypress/reporter");
+          const { allureCypress } = require("@benchesh/allure-cypress/reporter");
 
           module.exports = {
             e2e: {
@@ -176,7 +176,7 @@ describe("write video for failed tests only", () => {
       `,
       "cypress.config.js": ({ allureDirPath }) =>
         `
-          const { allureCypress } = require("allure-cypress/reporter");
+          const { allureCypress } = require("@benchesh/allure-cypress/reporter");
 
           module.exports = {
             e2e: {
@@ -241,7 +241,7 @@ describe("write video for failed tests only", () => {
       `,
       "cypress.config.js": ({ allureDirPath }) =>
         `
-          const { allureCypress } = require("allure-cypress/reporter");
+          const { allureCypress } = require("@benchesh/allure-cypress/reporter");
 
           module.exports = {
             e2e: {

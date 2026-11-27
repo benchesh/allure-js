@@ -103,7 +103,7 @@ it("can be used with custom Node events", async () => {
   const { tests, groups, envInfo } = await runCypressInlineTest({
     "cypress.config.js": ({ allureDirPath }) => `
       const { defineConfig } = require("cypress");
-      const { allureCypress } = require("allure-cypress/reporter");
+      const { allureCypress } = require("@benchesh/allure-cypress/reporter");
 
       module.exports = defineConfig({
         e2e: {
