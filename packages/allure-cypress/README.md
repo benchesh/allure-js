@@ -1,6 +1,15 @@
 # allure-cypress
 
 > Allure framework integration for Cypress
+>
+> **This is an unofficial fork** of [allure-cypress](https://github.com/allure-framework/allure-js/tree/main/packages/allure-cypress)
+> by Qameta Software, distributed under the Apache License 2.0. It is not endorsed by Qameta Software or the Allure
+> project. Changes from the original:
+>
+> - Every attempt of a retried Cypress test is reported as a separate result instead of being overwritten by the
+>   next attempt. Allure shows the earlier attempts in the **Retries** tab of the last one.
+> - The `Retry` parameter now holds the attempt index rather than the configured maximum number of retries.
+> - A `beforeEach` or `afterEach` hook failure that triggers a retry is reported as failed.
 
 [<img src="https://allurereport.org/public/img/allure-report.svg" height="85px" alt="Allure Report logo" align="right" />](https://allurereport.org "Allure Report")
 

@@ -1,6 +1,6 @@
 {
-  "name": "allure-cypress",
-  "version": "3.15.0",
+  "name": "@benchesh/allure-cypress",
+  "version": "3.15.0-retries.1",
   "description": "Allure Cypress integration",
   "keywords": [
     "allure",
@@ -12,15 +12,15 @@
     "testing",
     "testops"
   ],
-  "homepage": "https://github.com/allure-framework/allure-js#readme",
+  "homepage": "https://github.com/benchesh/allure-js#readme",
   "bugs": {
-    "url": "https://github.com/allure-framework/allure-js/issues"
+    "url": "https://github.com/benchesh/allure-js/issues"
   },
   "license": "Apache-2.0",
   "author": "Qameta Software <allure@qameta.io> (https://qameta.io/)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/allure-framework/allure-js.git",
+    "url": "git+https://github.com/benchesh/allure-js.git",
     "directory": "packages/allure-cypress"
   },
   "directories": {
@@ -43,6 +43,9 @@
       "import": "./dist/esm/reporter.js",
       "require": "./dist/cjs/reporter.js"
     }
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "allure-report": "allure serve ./out/allure-results",
